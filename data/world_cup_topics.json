@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-28 18:07:28",
+  "update_time": "2026-11-29 02:47:14",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,15 +12,9 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [
-        {
-          "title": "三角洲行动烽火世界杯",
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF",
-          "hot": 0
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "知乎": {
       "topics": [],
@@ -32,7 +26,7 @@
         {
           "title": "U17国足将迎战塞尔维亚",
           "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
-          "hot": "1105.4万"
+          "hot": "1078.2万"
         }
       ],
       "count": 1,
@@ -41,12 +35,12 @@
     "虎扑": {
       "topics": [
         {
-          "title": "TA：30年世界杯决赛举办地未定；西班牙政治局势可能有影响",
+          "title": "半场：埃尔切1-3马竞，格里马尔多、李刚仁、小蜘蛛破门",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "队报：贝林厄姆通过心理治疗疏导改善心态，预计和皇马续约",
+          "title": "阿尔瓦雷斯破门扩大比分！马竞3-1埃尔切",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -56,7 +50,7 @@
           "hot": ""
         },
         {
-          "title": "姆巴佩适用nba格林公式吗？",
+          "title": "基米希红牌有人看到了吗",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
