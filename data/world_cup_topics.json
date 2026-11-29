@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-29 16:33:41",
+  "update_time": "2026-11-30 01:37:49",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,9 +12,15 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "三角洲行动烽火世界杯",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF",
+          "hot": 0
+        }
+      ],
+      "count": 1,
+      "status": "success"
     },
     "知乎": {
       "topics": [],
@@ -24,43 +30,48 @@
     "抖音": {
       "topics": [
         {
-          "title": "2026成都混团世界杯今日开赛",
-          "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
-          "hot": "1054.3万"
-        },
-        {
           "title": "男篮世预赛对阵黎巴嫩名单出炉",
           "url": "https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89",
-          "hot": "924万"
-        },
-        {
-          "title": "穆里尼奥称相信贝林厄姆说是点球",
-          "url": "https://www.douyin.com/search/%E7%A9%86%E9%87%8C%E5%B0%BC%E5%A5%A5%E7%A7%B0%E7%9B%B8%E4%BF%A1%E8%B4%9D%E6%9E%97%E5%8E%84%E5%A7%86%E8%AF%B4%E6%98%AF%E7%82%B9%E7%90%83",
-          "hot": "895.8万"
+          "hot": "797.6万"
         }
       ],
-      "count": 3,
+      "count": 1,
       "status": "success"
     },
     "虎扑": {
       "topics": [
         {
-          "title": "队报：曼城中场成外界质疑焦点，谢尔基和恩佐职责重叠",
+          "title": "满分！亚马尔vs拉科鲁尼亚数据：1球2助，3过人3成功",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "哈兰德影响愈发重；曼城内部认为恩佐无球贡献差，影响队友",
+          "title": "蓝月苦主！哈弗茨近5次对阵曼城贡献4球1助，场均参与1球",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "现在推上外网特别精彩，熊居莱尔杨迪姆巴佩赫伊森穆鸟裤袜轮番被开会，没点到名的没被开",
+          "title": "梅里诺头球摆渡，哈弗茨鱼跃破门！阿森纳1-1曼城！",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "帽子戏法！亚马尔助攻拉菲尼亚破门，巴萨5-1",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]拉菲尼亚西甲第8次头球破门，最近4球全部来自亚马尔助攻",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "隔壁亚马尔有没有可能改年龄了？看好早衰",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 3,
+      "count": 6,
       "status": "success"
     },
     "懂球帝": {
