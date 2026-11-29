@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-30 01:37:49",
+  "update_time": "2026-11-30 07:55:40",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,15 +12,9 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [
-        {
-          "title": "三角洲行动烽火世界杯",
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF",
-          "hot": 0
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "知乎": {
       "topics": [],
@@ -30,9 +24,9 @@
     "抖音": {
       "topics": [
         {
-          "title": "男篮世预赛对阵黎巴嫩名单出炉",
-          "url": "https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89",
-          "hot": "797.6万"
+          "title": "RSG夺得瑞典烽火世界杯冠军",
+          "url": "https://www.douyin.com/search/RSG%E5%A4%BA%E5%BE%97%E7%91%9E%E5%85%B8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%A0%E5%86%9B",
+          "hot": "918.1万"
         }
       ],
       "count": 1,
@@ -41,37 +35,32 @@
     "虎扑": {
       "topics": [
         {
-          "title": "满分！亚马尔vs拉科鲁尼亚数据：1球2助，3过人3成功",
+          "title": "体育报：迷你罗首次获胜利一线队征召，将与父亲C罗同场训练",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "蓝月苦主！哈弗茨近5次对阵曼城贡献4球1助，场均参与1球",
+          "title": "b费又踢出了一场代表作，完全不值得续约",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "梅里诺头球摆渡，哈弗茨鱼跃破门！阿森纳1-1曼城！",
+          "title": "关于加维，今天看完比赛有感",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "帽子戏法！亚马尔助攻拉菲尼亚破门，巴萨5-1",
+          "title": "有没有喜欢亚马尔，但是不喜欢梅西或者说对梅西无感的",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]拉菲尼亚西甲第8次头球破门，最近4球全部来自亚马尔助攻",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "隔壁亚马尔有没有可能改年龄了？看好早衰",
+          "title": "【眼见为实】维尼修斯右路集锦视频：维尼修斯右边锋踢得如何？他是如何充当45度小高球定向投掷爆破手的？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 6,
+      "count": 5,
       "status": "success"
     },
     "懂球帝": {
