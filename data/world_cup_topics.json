@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-29 02:47:14",
+  "update_time": "2026-11-29 08:23:47",
   "sources": {
     "微博": {
       "topics": [],
@@ -26,7 +26,7 @@
         {
           "title": "U17国足将迎战塞尔维亚",
           "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
-          "hot": "1078.2万"
+          "hot": "1131万"
         }
       ],
       "count": 1,
@@ -35,27 +35,52 @@
     "虎扑": {
       "topics": [
         {
-          "title": "半场：埃尔切1-3马竞，格里马尔多、李刚仁、小蜘蛛破门",
+          "title": "菲利克斯：仍梦想回欧洲豪门，最重要的是能踢自己的位置",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "阿尔瓦雷斯破门扩大比分！马竞3-1埃尔切",
+          "title": "菲利克斯：C罗退出葡萄牙队后没任何变化，他还在冲击1000球",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "德容如果踢后卫能和罗德里兼容吗",
+          "title": "菲利克斯：马竞踢法确实不适合我，但只有马竞愿支付1.26亿",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "基米希红牌有人看到了吗",
+          "title": "阿斯：皇马或就贝林厄姆第二黄上诉，称有画面显示存在接触",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "B费-梅努-蒂勒曼斯",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]巴萨官方：罗德里、克里斯滕森复出，已获准参赛",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]世体：罗德里在场时巴萨传控+进攻表现更好，但场均失球更多",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "在这儿控制变量维尼修斯是真的搞笑，皇马的问题压根不是边路",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "防守两次被打穿，全屏开会维尼修斯",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 4,
+      "count": 9,
       "status": "success"
     },
     "懂球帝": {
