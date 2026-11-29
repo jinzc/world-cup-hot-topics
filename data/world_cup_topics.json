@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-29 08:23:47",
+  "update_time": "2026-11-29 16:33:41",
   "sources": {
     "微博": {
       "topics": [],
@@ -24,63 +24,43 @@
     "抖音": {
       "topics": [
         {
-          "title": "U17国足将迎战塞尔维亚",
-          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
-          "hot": "1131万"
+          "title": "2026成都混团世界杯今日开赛",
+          "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
+          "hot": "1054.3万"
+        },
+        {
+          "title": "男篮世预赛对阵黎巴嫩名单出炉",
+          "url": "https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89",
+          "hot": "924万"
+        },
+        {
+          "title": "穆里尼奥称相信贝林厄姆说是点球",
+          "url": "https://www.douyin.com/search/%E7%A9%86%E9%87%8C%E5%B0%BC%E5%A5%A5%E7%A7%B0%E7%9B%B8%E4%BF%A1%E8%B4%9D%E6%9E%97%E5%8E%84%E5%A7%86%E8%AF%B4%E6%98%AF%E7%82%B9%E7%90%83",
+          "hot": "895.8万"
         }
       ],
-      "count": 1,
+      "count": 3,
       "status": "success"
     },
     "虎扑": {
       "topics": [
         {
-          "title": "菲利克斯：仍梦想回欧洲豪门，最重要的是能踢自己的位置",
+          "title": "队报：曼城中场成外界质疑焦点，谢尔基和恩佐职责重叠",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "菲利克斯：C罗退出葡萄牙队后没任何变化，他还在冲击1000球",
+          "title": "哈兰德影响愈发重；曼城内部认为恩佐无球贡献差，影响队友",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "菲利克斯：马竞踢法确实不适合我，但只有马竞愿支付1.26亿",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "阿斯：皇马或就贝林厄姆第二黄上诉，称有画面显示存在接触",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "B费-梅努-蒂勒曼斯",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "[流言板]巴萨官方：罗德里、克里斯滕森复出，已获准参赛",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "[流言板]世体：罗德里在场时巴萨传控+进攻表现更好，但场均失球更多",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "在这儿控制变量维尼修斯是真的搞笑，皇马的问题压根不是边路",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "防守两次被打穿，全屏开会维尼修斯",
+          "title": "现在推上外网特别精彩，熊居莱尔杨迪姆巴佩赫伊森穆鸟裤袜轮番被开会，没点到名的没被开",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 9,
+      "count": 3,
       "status": "success"
     },
     "懂球帝": {
