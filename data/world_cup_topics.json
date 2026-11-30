@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-30 15:53:05",
+  "update_time": "2026-12-01 05:09:03",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,12 +29,27 @@
     "虎扑": {
       "topics": [
         {
-          "title": "阿斯：皇马对贝林厄姆的红牌愤怒又无奈，申诉前景不乐观",
+          "title": "穆西亚拉缺席时间或延长至8周，拜仁希望他彻底伤愈再复出",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "希勒：保留B费队长身份是唯一可行决定，他得站出来带队前进",
+          "title": "U17世界杯亚洲球队首日三队出战全部出局，中澳日韩今晚出战",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "U17世界杯淘汰赛首日：巴西、摩洛哥均4-1晋级；16强8席已定",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "欧足联官方：因马赛球迷殴打保加利亚球迷，被罚欧联闭门踢",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "球队没钱没人，结果拿着32.5万周薪的拉什福德不能骂？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -49,12 +64,22 @@
           "hot": ""
         },
         {
-          "title": "[流言板]阿斯：皇马对贝林厄姆的红牌愤怒又无奈，申诉前景不乐观",
+          "title": "[流言板]罗德里：欧冠决赛是迄今最重要时刻；梦想随巴萨赢重要冠军",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "德布劳内冬窗加盟皇马",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]维尼修斯怒斥裁判：你判罚尺度不一，我被犯规你从来不吹",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 10,
       "status": "success"
     },
     "懂球帝": {
