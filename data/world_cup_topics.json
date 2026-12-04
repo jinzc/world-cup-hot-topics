@@ -1,10 +1,23 @@
 {
-  "update_time": "2026-12-05 00:50:34",
+  "update_time": "2026-12-05 07:45:10",
   "sources": {
     "微博": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "C罗988球",
+          "url": "https://s.weibo.com/weibo?q=C%E7%BD%97988%E7%90%83",
+          "hot": 0,
+          "label": ""
+        },
+        {
+          "title": "混团世界杯四强出炉",
+          "url": "https://s.weibo.com/weibo?q=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89",
+          "hot": 0,
+          "label": ""
+        }
+      ],
+      "count": 2,
+      "status": "success"
     },
     "百度": {
       "topics": [],
@@ -29,22 +42,37 @@
     "虎扑": {
       "topics": [
         {
-          "title": "利雅得胜利vs库迪西亚首发：C罗领衔，菲利克斯、马内出战",
+          "title": "鼓励队友！C罗获评全场最佳后将奖项送给队内21岁小将",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]内维尔：B费这赛季表现真的很糟糕，他脑子里似乎出了点问题",
+          "title": "不满摩洛哥包揽四项大奖！塞内加尔足协官方向非足联提抗议",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]弗里克：亚马尔的问题必须小心对待，否则会缺阵两三个月",
+          "title": "U17世界杯八强分布：欧洲3队，南美、非洲各2队，亚洲仅日本",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "巴萨大爹亚马尔伤缺一个月",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "目前联赛亚马尔进球转化率13%，迪奥曼德17%，维尼修斯6%",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "前100场对比：C罗让全队进251球，姆巴佩只让全队进186球",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 3,
+      "count": 6,
       "status": "success"
     },
     "懂球帝": {
