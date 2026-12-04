@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-03 19:13:46",
+  "update_time": "2026-12-04 15:43:15",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,37 +29,22 @@
     "虎扑": {
       "topics": [
         {
-          "title": "弗罗因德：已上诉了基米希的停赛；任何引援都必须合情合理",
+          "title": "连胜被终结后穆帅重启双后腰，教练组希望卡马文加扮演恩佐",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗马诺：多支意甲球队冬窗想租中卫莱奥尼，但利物浦不放人",
+          "title": "每体：罗德里在对方半场52次传球，弗里克换下他后险些崩盘",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗德里：亚马尔有望统治世界足坛，我最欣赏他的团队精神",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "每体：巴萨希望亚马尔出战塞尔塔和曼城，随后对马拉加轮休",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "弗里克掐断马竞进攻，罗德里打出来巴萨后最强之战",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "转，这两个发型的梅西，哪个更强？",
+          "title": "目前联赛亚马尔进球转化率13%，迪奥曼德17%，维尼修斯6%",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 6,
+      "count": 3,
       "status": "success"
     },
     "懂球帝": {
