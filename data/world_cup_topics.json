@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-06 00:59:38",
+  "update_time": "2026-12-06 07:07:58",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,27 +29,42 @@
     "虎扑": {
       "topics": [
         {
-          "title": "B费助攻，库尼亚破门首开记录，曼联1-0考文垂",
+          "title": "弗里克：拉菲尼亚对我们非常重要；为加维取得进球感到高兴",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "利物浦官方：巴尔科拉和麦卡利斯特将缺席对阵利兹联的比赛",
+          "title": "孔德：亚马尔缺阵我们仍能贯彻战术；非常渴望与曼城交手",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "阿利松右路独闯龙潭，小角度抽射破门，维拉1-3水晶宫",
+          "title": "ESPN跟队：佩德里在对阵塞尔塔的比赛中受了点伤",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "索博战切尔西全场仅40脚传球，比门将阿利松还要少1次",
+          "title": "加维：效力世界最佳球队就必须赢球，夺冠需要每个人的贡献",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]ESPN跟队：佩德里在对阵塞尔塔的比赛中受了点伤",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]孔德：亚马尔缺阵我们仍能贯彻战术；非常渴望与曼城交手",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "卡马进球的这次进攻配合：姆巴佩传球给迪奥曼德，迪奥曼德传给卡马，不在镜头里的左边锋去哪里了？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 4,
+      "count": 7,
       "status": "success"
     },
     "懂球帝": {
