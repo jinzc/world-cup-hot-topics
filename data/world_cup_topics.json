@@ -1,23 +1,10 @@
 {
-  "update_time": "2026-12-07 07:12:56",
+  "update_time": "2026-12-07 15:44:06",
   "sources": {
     "微博": {
-      "topics": [
-        {
-          "title": "孙颖莎 混团世界杯",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%20%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF",
-          "hot": 0,
-          "label": ""
-        },
-        {
-          "title": "国乒混团世界杯决赛",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%B3%E8%B5%9B",
-          "hot": 0,
-          "label": ""
-        }
-      ],
-      "count": 2,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "百度": {
       "topics": [],
@@ -25,9 +12,15 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "巨大C罗雕像前甲亢哥与众人齐Siu",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B7%A8%E5%A4%A7C%E7%BD%97%E9%9B%95%E5%83%8F%E5%89%8D%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E4%BC%97%E4%BA%BA%E9%BD%90Siu",
+          "hot": 0
+        }
+      ],
+      "count": 1,
+      "status": "success"
     },
     "知乎": {
       "topics": [],
@@ -37,9 +30,9 @@
     "抖音": {
       "topics": [
         {
-          "title": "混团世界杯国乒力克日本夺冠",
-          "url": "https://www.douyin.com/search/%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC%E5%A4%BA%E5%86%A0",
-          "hot": "961.5万"
+          "title": "Speed中国行打卡C罗雕像",
+          "url": "https://www.douyin.com/search/Speed%E4%B8%AD%E5%9B%BD%E8%A1%8C%E6%89%93%E5%8D%A1C%E7%BD%97%E9%9B%95%E5%83%8F",
+          "hot": "788.6万"
         }
       ],
       "count": 1,
@@ -48,17 +41,37 @@
     "虎扑": {
       "topics": [
         {
-          "title": "[流言板]皇马TV：楚阿梅尼染红但亚马尔却没牌，这种双标会导致腐败",
+          "title": "SIU！甲亢哥上海行首日，成功打卡南京东路巨大C罗雕像",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "为什么秘书现在如此讨厌维尼修斯和贝林厄姆，而非凯恩、亚马尔和拉菲尼亚？",
+          "title": "TA：阿尔特塔对厄德高/哈弗茨表现不满意，阿森纳进攻打不开",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "谁在赢球夜还惦记卖B费",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "虽然少了亚马尔和佩德里 但依然被看好",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]每体：佩德里因伤将缺席约两周，今年内恐难再度登场",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]ESPN跟队：佩德里在对阵塞尔塔的比赛中受了点伤",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 2,
+      "count": 6,
       "status": "success"
     },
     "懂球帝": {
