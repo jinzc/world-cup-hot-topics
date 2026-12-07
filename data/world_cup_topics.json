@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-07 15:44:06",
+  "update_time": "2026-12-08 05:40:49",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,15 +12,9 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [
-        {
-          "title": "巨大C罗雕像前甲亢哥与众人齐Siu",
-          "url": "https://search.bilibili.com/all?keyword=%E5%B7%A8%E5%A4%A7C%E7%BD%97%E9%9B%95%E5%83%8F%E5%89%8D%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E4%BC%97%E4%BA%BA%E9%BD%90Siu",
-          "hot": 0
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "知乎": {
       "topics": [],
@@ -28,50 +22,59 @@
       "status": "empty"
     },
     "抖音": {
-      "topics": [
-        {
-          "title": "Speed中国行打卡C罗雕像",
-          "url": "https://www.douyin.com/search/Speed%E4%B8%AD%E5%9B%BD%E8%A1%8C%E6%89%93%E5%8D%A1C%E7%BD%97%E9%9B%95%E5%83%8F",
-          "hot": "788.6万"
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "虎扑": {
       "topics": [
         {
-          "title": "SIU！甲亢哥上海行首日，成功打卡南京东路巨大C罗雕像",
+          "title": "日本U17遭法国淘汰，本届U17世界杯亚足联球队已全军覆没",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "TA：阿尔特塔对厄德高/哈弗茨表现不满意，阿森纳进攻打不开",
+          "title": "大马丁：世界杯决赛西班牙比阿根廷多休息一天，难理解安排",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "谁在赢球夜还惦记卖B费",
+          "title": "梅努利马均缺席训练，拉什福德时隔1个月伤愈复出首次参训",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "虽然少了亚马尔和佩德里 但依然被看好",
+          "title": "跟队：阿森纳今夏诚意一度打动维尼修斯，皇马最终强势留人",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]每体：佩德里因伤将缺席约两周，今年内恐难再度登场",
+          "title": "[流言板]世体：弗里克考虑让罗德里搭档奥尔莫，沿用对阵马竞的后防",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]ESPN跟队：佩德里在对阵塞尔塔的比赛中受了点伤",
+          "title": "[流言板]弗里克：罗德里就像场上的教练，能让每名球员都更上一层楼",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]罗德里：后腰要像场上的教练一样，具备领袖气质非常重要",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "仔细想一下，罗德里费尔明奥尔莫的中场不就是西班牙光头教练理想的一个中场排阵吗，那打曼城还是有的打啊",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "姆巴佩上场前后全队的威胁立马上升了",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 6,
+      "count": 9,
       "status": "success"
     },
     "懂球帝": {
