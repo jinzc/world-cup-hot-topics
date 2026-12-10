@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-10 04:32:29",
+  "update_time": "2026-12-10 17:21:41",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,22 +29,32 @@
     "虎扑": {
       "topics": [
         {
-          "title": "姆巴佩接库库雷利亚传球内切破门，皇马1-0阿森纳",
+          "title": "戴尔：从热刺和凯恩去拜仁让我们焕发活力，想再进英格兰队",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "穆西亚拉德转身价从8000万暴跌至5000万，巅峰身价曾达1.4亿",
+          "title": "卫报独家：蒙塔利亚尼将继续担任中北美及加勒比海足联主席",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "阿森纳vs皇马首发：斯凯利重回首发，贝林厄姆PK赖斯",
+          "title": "卫报独家：国际足联可能废除和平奖；巴洛贡修正案可能否决",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "这赛季有很多黑B费的",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]前巴萨体育总监普拉内斯在竞争曼联岗位&amp;曾500万欧签佩德里",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 3,
+      "count": 5,
       "status": "success"
     },
     "懂球帝": {
