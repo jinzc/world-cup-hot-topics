@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 11:13:02",
+  "update_time": "2026-12-12 04:40:48",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,32 +29,57 @@
     "虎扑": {
       "topics": [
         {
-          "title": "【集锦】U17世界杯：西班牙点球4-2十人塞内加尔晋级决赛",
+          "title": "亚马尔谈世界杯决赛看点：梅西、巴萨渊源、欧美超级杯遗憾",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "记者：高层言论对穆西亚拉身价影响不大，主因还是他的伤病",
+          "title": "亚马尔：我的任务是帮助球队赢球，而不是追求个人表现",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "穆阿尼本赛季欧联已参与8球，三级欧战中仅次于姆巴佩的10球",
+          "title": "近40亿美元！Netflix击败FOX，拿下未来两届世界杯美国版权",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "亚马尔：梅西是历史第一人，我想学习他的比赛视野和纵向内切传球",
+          "title": "中国女足世界杯同组对手：加拿大、意大利、委内瑞拉/南非",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "巴萨前两个赛季没有被欧足联针对谁相信……",
+          "title": "罗德里谈决赛后与莫利纳冲突：从他身边经过，就给了我一下",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "当初腾哈格任命b费为队长的原因是什么？",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "我魔明年夏天一定要逢低抄底维尼修斯，这是我魔现阶段能买到的唯一的巨星，再购入帕斯，复兴指日可待",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "关于贝林厄姆、巴尔韦德和居莱尔",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "罗德里戈回归训练后发文：“无比快乐，心怀感激”",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]得知库库加盟皇马，加维：非常高兴，和他做对手你会讨厌他",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 10,
       "status": "success"
     },
     "懂球帝": {
