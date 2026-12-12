@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 04:40:48",
+  "update_time": "2026-12-12 18:56:42",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,32 +29,17 @@
     "虎扑": {
       "topics": [
         {
-          "title": "亚马尔谈世界杯决赛看点：梅西、巴萨渊源、欧美超级杯遗憾",
+          "title": "恩佐：不后悔在切尔西的最后几个月，对旧主进球不庆祝",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "亚马尔：我的任务是帮助球队赢球，而不是追求个人表现",
+          "title": "穆里尼奥：踢阿森纳维尼修斯没上，因为那场甚至不需要换人",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "近40亿美元！Netflix击败FOX，拿下未来两届世界杯美国版权",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "中国女足世界杯同组对手：加拿大、意大利、委内瑞拉/南非",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "罗德里谈决赛后与莫利纳冲突：从他身边经过，就给了我一下",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "当初腾哈格任命b费为队长的原因是什么？",
+          "title": "恩佐谈曼城vs蓝军：控制不了别人怎么对我，我啥都不后悔",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -64,22 +49,22 @@
           "hot": ""
         },
         {
-          "title": "关于贝林厄姆、巴尔韦德和居莱尔",
+          "title": "有没有全程看了U17世界杯的",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗德里戈回归训练后发文：“无比快乐，心怀感激”",
+          "title": "长文聊聊关于我看维尼修斯这名球员的完整心路历程",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]得知库库加盟皇马，加维：非常高兴，和他做对手你会讨厌他",
+          "title": "不是维尼修斯弱是杨迪太强了",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 10,
+      "count": 7,
       "status": "success"
     },
     "懂球帝": {
