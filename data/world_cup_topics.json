@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 15:38:49",
+  "update_time": "2026-12-15 12:53:26",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,27 +29,12 @@
     "虎扑": {
       "topics": [
         {
-          "title": "TA：厄德高团队称对他领导力认知不全面，世界杯形态更真实",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "队报：皇马不再将维尼修斯视作非卖品，问题在于没人接高薪",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "有不少曼联球迷连C罗都不尊重",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "老早就说了B费和齐尔克泽不兼容，为啥主教练就是不信呢。他俩同时首发必有一灾难",
+          "title": "搬运：维尼修斯离开伯纳乌球场时，皇马球迷围住他的车，高喊他的名字",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 4,
+      "count": 1,
       "status": "success"
     },
     "懂球帝": {
