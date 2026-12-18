@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 09:20:39",
+  "update_time": "2026-12-18 15:58:54",
   "sources": {
     "微博": {
       "topics": [],
@@ -27,20 +27,9 @@
       "status": "empty"
     },
     "虎扑": {
-      "topics": [
-        {
-          "title": "名宿：若贝林厄姆先当三狮队长也不意外，不觉得对赖斯不公",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "B费2027夏想走，已经不是自由身了",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        }
-      ],
-      "count": 2,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "懂球帝": {
       "topics": [],
