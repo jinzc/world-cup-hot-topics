@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 15:58:54",
+  "update_time": "2026-12-18 22:55:13",
   "sources": {
     "微博": {
       "topics": [],
@@ -27,9 +27,30 @@
       "status": "empty"
     },
     "虎扑": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "美国议员联名质疑国际足联给网飞转播权，呼吁美国国内免费",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "图片报：拜仁锋线伤病严重，重新关注拉什福德在曼联的处境",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]内维尔：出战枪手有4名曼联球员不可或缺，拉什福德值得首发",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "事到如今，只能姆巴佩牺牲一下轮换了",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        }
+      ],
+      "count": 4,
+      "status": "success"
     },
     "懂球帝": {
       "topics": [],
