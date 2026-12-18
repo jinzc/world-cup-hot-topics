@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-19 03:38:09",
+  "update_time": "2026-12-19 07:30:20",
   "sources": {
     "微博": {
       "topics": [
@@ -29,46 +29,14 @@
       "status": "empty"
     },
     "抖音": {
-      "topics": [
-        {
-          "title": "C罗回应父子同场竞技可能性",
-          "url": "https://www.douyin.com/search/C%E7%BD%97%E5%9B%9E%E5%BA%94%E7%88%B6%E5%AD%90%E5%90%8C%E5%9C%BA%E7%AB%9E%E6%8A%80%E5%8F%AF%E8%83%BD%E6%80%A7",
-          "hot": "919万"
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "虎扑": {
-      "topics": [
-        {
-          "title": "马赛官方：欧足联处罚明显有失公允，将立即向CAS上诉",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "罗马诺：只有哈弗茨最终拒绝续约阿森纳，拜仁才认真考虑他",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "埃弗拉：对阵梅西时大多数时候我都占上风；人们就是嫉妒C罗",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "9场0球！28岁拉什福德身价仅剩2500万 续约3年跌5500万巴萨拒买断",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "首届欧足联“年度最佳男子裁判”奖提名名单公布，无西班牙裁判入选",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        }
-      ],
-      "count": 5,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "懂球帝": {
       "topics": [],
