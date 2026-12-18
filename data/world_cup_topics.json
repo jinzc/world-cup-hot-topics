@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-18 05:04:06",
+  "update_time": "2026-12-18 09:20:39",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,27 +29,17 @@
     "虎扑": {
       "topics": [
         {
-          "title": "埃弗拉：有人嫌C罗老了、不防守，那你们何时见过梅西防守",
+          "title": "名宿：若贝林厄姆先当三狮队长也不意外，不觉得对赖斯不公",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "德天空：若阿森纳未和哈弗茨谈妥续约明夏可能卖，拜仁关注",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "德天空：拜仁讨论过莱万回归但最终放弃，更想签特雷索尔迪",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "跟队：基耶萨&amp;远藤航&amp;青训都可能离队；利物浦对重伤员谨慎",
+          "title": "B费2027夏想走，已经不是自由身了",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 4,
+      "count": 2,
       "status": "success"
     },
     "懂球帝": {
