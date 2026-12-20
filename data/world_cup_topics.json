@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20 09:46:24",
+  "update_time": "2026-12-20 15:52:23",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,17 +29,32 @@
     "虎扑": {
       "topics": [
         {
-          "title": "拉菲尼亚17场24球领跑西甲金靴，剩20轮冲击梅西50球纪录",
+          "title": "皇马16人德转身价下跌，维尼修斯跌幅西甲第一",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗德里媒体评分10分满分",
+          "title": "曼晚：战阿森纳拉什福德或首发；桑托斯梅努芒特三中场",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "解说赞拉菲尼亚：上季金靴姆巴佩才进25球，他已进24个",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "大牌尽出却表现飘忽，维尔茨带队的利物浦比周中更强吗？",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "保利尼奥：即便限薪也愿留在中超；中国足球媒体报道没力度",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 2,
+      "count": 5,
       "status": "success"
     },
     "懂球帝": {
