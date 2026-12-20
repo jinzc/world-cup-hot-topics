@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20 22:18:13",
+  "update_time": "2026-12-21 03:13:28",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,12 +29,47 @@
     "虎扑": {
       "topics": [
         {
-          "title": "跟队：争议判罚热刺抗议不够；上次英超客场点球是凯恩罚的",
+          "title": "7个月前拉什福德还随巴萨捧起联赛冠军，回曼联如今英超垫底",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "B费：对曼联今天表现满意，我确信下轮我们不会垫底了",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "哈弗茨vs曼联数据：1进球，1射1正+6对抗4胜，13次丢失球权",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "剑南春首发-拉科vs皇马：贝林厄姆领衔，维尼修斯替补",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]7个月前拉什福德还随巴萨捧起联赛冠军，回曼联如今英超垫底",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]拉什福德本场完成24次冲刺，是曼联全队冲刺最多的球员",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]7个月前拉什福德还随巴萨捧起联赛冠军，回曼联如今英超垫底",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]剑南春首发-拉科vs皇马：贝林厄姆领衔，维尼修斯替补",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 1,
+      "count": 8,
       "status": "success"
     },
     "懂球帝": {
