@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20 06:54:54",
+  "update_time": "2026-12-20 09:46:24",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,12 +29,17 @@
     "虎扑": {
       "topics": [
         {
-          "title": "世体：亚马尔前往迪拜度假10天，巴萨理疗师随行助其康复",
+          "title": "拉菲尼亚17场24球领跑西甲金靴，剩20轮冲击梅西50球纪录",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "罗德里媒体评分10分满分",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 1,
+      "count": 2,
       "status": "success"
     },
     "懂球帝": {
