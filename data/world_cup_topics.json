@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20 15:52:23",
+  "update_time": "2026-12-20 22:18:13",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,32 +29,12 @@
     "虎扑": {
       "topics": [
         {
-          "title": "皇马16人德转身价下跌，维尼修斯跌幅西甲第一",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "曼晚：战阿森纳拉什福德或首发；桑托斯梅努芒特三中场",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "解说赞拉菲尼亚：上季金靴姆巴佩才进25球，他已进24个",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "大牌尽出却表现飘忽，维尔茨带队的利物浦比周中更强吗？",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "保利尼奥：即便限薪也愿留在中超；中国足球媒体报道没力度",
+          "title": "跟队：争议判罚热刺抗议不够；上次英超客场点球是凯恩罚的",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 1,
       "status": "success"
     },
     "懂球帝": {
