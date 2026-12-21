@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-21 22:52:04",
+  "update_time": "2026-12-22 06:28:21",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,32 +29,37 @@
     "虎扑": {
       "topics": [
         {
-          "title": "哈弗茨：阿森纳近期失误太多，曼联就算倒数也制造很大麻烦",
+          "title": "英超11月以来射手榜：阿利松7球居首，哈兰德勒温次席",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "图片报：诺伊尔预计将退役，拜仁拟扶正乌尔比希并签二门",
+          "title": "Archivo VAR：阿利松被直接出示红牌罚下合理，VAR不应介入",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]世体：卡萨多疑似嘲讽姆巴佩无西甲和金球，视频真实性存疑",
+          "title": "英超官方：VAR提示阿利松犯规不是蹬踏腿部动作，红牌变黄牌",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "亚马尔女友：谈恋爱是亚马尔先约的我，他又高又帅，身上也很好闻",
+          "title": "阿利松vs切尔西数据：2进球，3射门2射正，过人成功率100%",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]世体：卡萨多疑似嘲讽姆巴佩无西甲和金球，视频真实性存疑",
+          "title": "[流言板]亚马尔喊话西甲官方：什么时候把金靴奖发给拉菲尼亚？",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "Chenduo：我和维尼修斯是很好的朋友；哈兰德：想邀请维尼修斯吃圣诞晚餐",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 6,
       "status": "success"
     },
     "懂球帝": {
