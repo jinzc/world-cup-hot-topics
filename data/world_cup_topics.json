@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-24 10:21:27",
+  "update_time": "2026-12-24 18:02:58",
   "sources": {
     "微博": {
       "topics": [
         {
-          "title": "C罗率队打破50年魔咒夺冠",
-          "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E7%8E%87%E9%98%9F%E6%89%93%E7%A0%B450%E5%B9%B4%E9%AD%94%E5%92%92%E5%A4%BA%E5%86%A0",
+          "title": "莫德里奇祝贺中国金球奖",
+          "url": "https://s.weibo.com/weibo?q=%E8%8E%AB%E5%BE%B7%E9%87%8C%E5%A5%87%E7%A5%9D%E8%B4%BA%E4%B8%AD%E5%9B%BD%E9%87%91%E7%90%83%E5%A5%96",
           "hot": 0,
           "label": ""
         }
@@ -36,42 +36,37 @@
     "虎扑": {
       "topics": [
         {
-          "title": "雅基罗维奇：维尔茨已经找回了状态，这就是利物浦签他原因",
+          "title": "皇马祝贺C罗夺冠，利雅得胜利表示感谢：伟大不分颜色",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "国际足联主席因凡蒂诺现身沙超杯颁奖仪式，C罗与其相拥",
+          "title": "BBC：拉菲尼亚没把亚马尔当威胁；两人是五大联赛最强组合",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "现场宣布马内当选最佳球员，C罗很是开心还亲了他一口",
+          "title": "斯科尔斯敦促曼联签下莱万多夫斯基救火，你觉得可行吗？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "维尔茨：克洛普执教德国后就一直鼓励我，帮我在利物浦发展",
+          "title": "阿尔瓦雷斯要价超过7000万都没有必要，原因如下：",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "突发消息：欧足联可能禁赛巴萨一个赛季！",
+          "title": "[流言板]阿斯：FIFA未对内格雷拉案立案，但欧足联可禁止巴萨踢欧冠",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]维尼修斯本赛季没有一个进球带来积分，穆帅仍相信他会爆发",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "阿斯：罗德里戈的状态比受伤前更好，所有人都会对他的复出惊叹不已，罗德里戈还能踢很久。无论如何，续约都不会有问题，皇家马德里对他非常满意。他将入选对阵赫塔费的比赛名单。",
+          "title": "[流言板]皇马祝贺C罗夺冠，利雅得胜利表示感谢：伟大不分颜色",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 7,
+      "count": 6,
       "status": "success"
     },
     "懂球帝": {
