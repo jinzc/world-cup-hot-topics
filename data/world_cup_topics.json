@@ -1,10 +1,17 @@
 {
-  "update_time": "2026-12-25 10:57:38",
+  "update_time": "2026-12-25 18:14:33",
   "sources": {
     "微博": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "上海7米C罗雕像连夜拆除",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B77%E7%B1%B3C%E7%BD%97%E9%9B%95%E5%83%8F%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4",
+          "hot": 0,
+          "label": ""
+        }
+      ],
+      "count": 1,
+      "status": "success"
     },
     "百度": {
       "topics": [],
@@ -29,32 +36,57 @@
     "虎扑": {
       "topics": [
         {
-          "title": "夺得沙超杯冠军后，C罗主动上前拥抱安慰伊万-托尼",
+          "title": "梅西开始投资电竞/酒店/餐厅，但归根结底影响力来自他声誉",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "英超官方晒视频：曼联丢第二球时，卢克-肖没注意到哈弗茨",
+          "title": "营销专家：梅西低调特质更吸引品牌合作；全球代言800万/家",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "拉菲尼亚17场24球，照这个水准踢到赛季结束，拿50球，与梅西持平，好于C罗。凯恩都靠进球数拿了金球，拉菲尼亚也应该得金球",
+          "title": "聊啥了？亚马尔与迪奥曼德迪拜一起看拳赛，二人相谈甚欢",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]卫报年度百大男球员：凯恩居首，亚马尔第2；梅西第9C罗第60",
+          "title": "WhoScored评英超本赛季目前最佳：哈兰德、B费、维尔茨领衔",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗马诺＆JFD：贝林厄姆与皇马的续约已接近完成，预计将于明年一月上旬公布。",
+          "title": "罗体：米兰考虑与莫德里奇续约一年，决定权在他本人手中",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "b费高居本赛季中场评分第一。蜀国之亡，非将军之罪也",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]库巴西：过去3年的经历难以言表；莱万曾教我如何盯防前锋",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]阿斯：FIFA未对内格雷拉案立案，但欧足联可禁止巴萨踢欧冠",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "“姆巴佩就是姆巴佩，如果以哈兰德的标准来评价肯定不及格。所以要结合他自身的特点来评价”",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "理性讨论：让贝林厄姆在皇马像在英格兰那样踢，对皇马和他本人是不是最佳选择？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 10,
       "status": "success"
     },
     "懂球帝": {
