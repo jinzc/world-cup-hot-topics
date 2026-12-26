@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-27 00:11:24",
+  "update_time": "2026-12-27 04:44:11",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,12 +29,7 @@
     "虎扑": {
       "topics": [
         {
-          "title": "去年8月至今五大联赛U21助攻榜：亚马尔、居莱尔、曼赞比前3",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "巴萨7球11助，回曼联10场0球：拉什福德还是体系球员吗？",
+          "title": "罗马诺：拉什福德愿加盟拜仁，曼联只接受出售或强制买断",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -44,22 +39,12 @@
           "hot": ""
         },
         {
-          "title": "为什么罗德里来巴萨之后的比赛评分基本没低过?",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "阿斯报：皇马已与贝林厄姆达成全面协议，正式签字将于2027年初完成，贝林厄姆将在皇马效力很多年",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "亚马尔到底是黑人还是混血？和杨迪坐在一起像黑人",
+          "title": "区里还有人支持阿尔瓦雷斯来吗？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 6,
+      "count": 3,
       "status": "success"
     },
     "懂球帝": {
