@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-27 04:44:11",
+  "update_time": "2026-12-27 08:31:00",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,22 +29,17 @@
     "虎扑": {
       "topics": [
         {
-          "title": "罗马诺：拉什福德愿加盟拜仁，曼联只接受出售或强制买断",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
           "title": "区里有老哥老球迷讲一下 内马尔走后的引援是如何引进格 库 登三位“绝世天才”的吗？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "区里还有人支持阿尔瓦雷斯来吗？",
+          "title": "为什么罗德里来巴萨之后的比赛评分基本没低过?",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 3,
+      "count": 2,
       "status": "success"
     },
     "懂球帝": {
