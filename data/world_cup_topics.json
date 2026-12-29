@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-29 16:01:44",
+  "update_time": "2026-12-30 01:04:27",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,15 +12,9 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [
-        {
-          "title": "C罗呼吁各国领袖停止战争",
-          "url": "https://search.bilibili.com/all?keyword=C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
-          "hot": 0
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "知乎": {
       "topics": [],
@@ -32,7 +26,7 @@
         {
           "title": "C罗呼吁各国领袖停止战争",
           "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
-          "hot": "910.9万"
+          "hot": "937.4万"
         }
       ],
       "count": 1,
@@ -41,47 +35,32 @@
     "虎扑": {
       "topics": [
         {
-          "title": "世体：我们关于维尼修斯自荐巴萨的愚人节新闻，取得了成功",
+          "title": "鲁尼：拉什福德很明显不想留在曼联&amp;看能不能和别人互换前锋",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "阿斯：读诗、弹琴、开Smart，B席活成了足球界的清流",
+          "title": "复刷了一遍德国22世界杯纪录片，发觉更多诡异细节",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "前锋洛佩斯被推荐给了曼联&amp;可能力压梅西拿“美洲之王”奖项",
+          "title": "如果那些年没有哈白布，光靠梅西一个人能不能成功？",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "马特乌斯：传莱万我都没激动&amp;我会立刻批准拜仁签下拉什福德",
+          "title": "[流言板]阿德耶米几乎让人忘掉亚马尔缺阵，弗里克需研究让二人共存",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "给B费配几个正经中场随便赢啊",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "区里有老哥老球迷讲一下 内马尔走后的引援是如何引进格 库 登三位“绝世天才”的吗？",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "欧洲杯决赛贝林厄姆VS西班牙部分回合，告诉你什么才是真正拥有“古典”元素的现代10号位",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "姆巴佩荣获最佳射手奖！",
+          "title": "姆巴佩获环足奖2026年最佳男足球员，最佳前锋，同场颁发了25一26赛季西甲最佳射手奖！",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 8,
+      "count": 5,
       "status": "success"
     },
     "懂球帝": {
