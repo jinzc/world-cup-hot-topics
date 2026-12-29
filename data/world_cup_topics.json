@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-30 01:04:27",
+  "update_time": "2026-12-30 07:23:34",
   "sources": {
     "微博": {
       "topics": [],
@@ -26,7 +26,7 @@
         {
           "title": "C罗呼吁各国领袖停止战争",
           "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
-          "hot": "937.4万"
+          "hot": "908.6万"
         }
       ],
       "count": 1,
@@ -35,12 +35,17 @@
     "虎扑": {
       "topics": [
         {
-          "title": "鲁尼：拉什福德很明显不想留在曼联&amp;看能不能和别人互换前锋",
+          "title": "恩佐vs埃弗顿数据：预期助攻0.02，26次触球",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "复刷了一遍德国22世界杯纪录片，发觉更多诡异细节",
+          "title": "b费是一直这样吗，还是就这场",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "B费52%参与率创纪录，但全队16轮仅进21球",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -55,12 +60,17 @@
           "hot": ""
         },
         {
-          "title": "姆巴佩获环足奖2026年最佳男足球员，最佳前锋，同场颁发了25一26赛季西甲最佳射手奖！",
+          "title": "门德斯：巴尔德会留在巴萨效力 亚马尔肯定会在巴萨结束职业生涯",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]Here we go！罗马诺：贝林厄姆同意与皇马续约5年，至2032年",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 5,
+      "count": 7,
       "status": "success"
     },
     "懂球帝": {
