@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-30 07:23:34",
+  "update_time": "2026-12-30 13:56:16",
   "sources": {
     "微博": {
       "topics": [],
@@ -12,9 +12,15 @@
       "status": "empty"
     },
     "B站": {
-      "topics": [],
-      "count": 0,
-      "status": "empty"
+      "topics": [
+        {
+          "title": "C罗称1000球比欧冠冠军重要",
+          "url": "https://search.bilibili.com/all?keyword=C%E7%BD%97%E7%A7%B01000%E7%90%83%E6%AF%94%E6%AC%A7%E5%86%A0%E5%86%A0%E5%86%9B%E9%87%8D%E8%A6%81",
+          "hot": 0
+        }
+      ],
+      "count": 1,
+      "status": "success"
     },
     "知乎": {
       "topics": [],
@@ -22,35 +28,14 @@
       "status": "empty"
     },
     "抖音": {
-      "topics": [
-        {
-          "title": "C罗呼吁各国领袖停止战争",
-          "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
-          "hot": "908.6万"
-        }
-      ],
-      "count": 1,
-      "status": "success"
+      "topics": [],
+      "count": 0,
+      "status": "empty"
     },
     "虎扑": {
       "topics": [
         {
-          "title": "恩佐vs埃弗顿数据：预期助攻0.02，26次触球",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "b费是一直这样吗，还是就这场",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "B费52%参与率创纪录，但全队16轮仅进21球",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "如果那些年没有哈白布，光靠梅西一个人能不能成功？",
+          "title": "麦卡：真希望梅西一辈子留在阿根廷队，但开心告别也很欣慰",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -63,14 +48,9 @@
           "title": "门德斯：巴尔德会留在巴萨效力 亚马尔肯定会在巴萨结束职业生涯",
           "url": "https://soccer.hupu.com/",
           "hot": ""
-        },
-        {
-          "title": "[流言板]Here we go！罗马诺：贝林厄姆同意与皇马续约5年，至2032年",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
         }
       ],
-      "count": 7,
+      "count": 3,
       "status": "success"
     },
     "懂球帝": {
