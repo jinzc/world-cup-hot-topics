@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01 16:00:16",
+  "update_time": "2027-01-02 00:34:55",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,47 +29,27 @@
     "虎扑": {
       "topics": [
         {
-          "title": "罗马诺：C罗目标生涯1000球+帮胜利夺冠，再决定是否继续踢",
+          "title": "拉什福德复苏，如添新援",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "1月份拉什福德能进球再吹",
+          "title": "[流言板]官方：拉什福德当选曼联12月最佳球员，球迷投票支持率达69%",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "这个夏窗多亏买了罗德里，不然这赛季不敢想",
+          "title": "[流言板]卡西：哈维跟我说巴萨还有比亚马尔更强的，羡慕他们的青训",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "罗德里的价值体现出来了",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "罗德里神级发挥，哈兰德真的劳累",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "[流言板]记者：8岁时亚马尔就被巴萨认定将成世界最佳，有意将其藏起",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "居莱尔是否已经超越巅峰罗德里和齐达内",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
-        },
-        {
-          "title": "维尔茨增肌后明显蜕变了，这个居莱尔应该再增肌几公斤，起码跟维体重一样！",
+          "title": "[流言板]马卡：贝林厄姆花一个多小时为球迷签名，他想成为皇马领袖",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         }
       ],
-      "count": 8,
+      "count": 4,
       "status": "success"
     },
     "懂球帝": {
