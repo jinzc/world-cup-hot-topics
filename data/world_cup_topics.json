@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01 02:33:54",
+  "update_time": "2027-01-01 08:13:12",
   "sources": {
     "微博": {
       "topics": [],
@@ -29,12 +29,37 @@
     "虎扑": {
       "topics": [
         {
-          "title": "巴西球员2026身价跌幅榜：维尼修斯、罗德里戈、米利唐前四",
+          "title": "太阳报评2026英超最佳阵：阿森纳5人入选，哈兰德、B费领衔",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
         {
-          "title": "[流言板]阿德耶米几乎让人忘掉亚马尔缺阵，弗里克需研究让二人共存",
+          "title": "2026年五大联赛进球参与榜：亚马尔36球居首，拉菲尼亚第二",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "2026年五大联赛助攻榜：B费19助领跑，迪马尔科、亚马尔紧随",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "意甲自然年进球历史榜：DV9、C罗33球并列榜首，马伦28球第8",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "B费罚丢了点球，你怎么看？",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "[流言板]每体：莱万重返巴萨训练基地，获俱乐部许可进行训练",
+          "url": "https://soccer.hupu.com/",
+          "hot": ""
+        },
+        {
+          "title": "复刷了一遍德国22世界杯纪录片，发觉更多诡异细节",
           "url": "https://soccer.hupu.com/",
           "hot": ""
         },
@@ -42,14 +67,9 @@
           "title": "米利唐，阿森西奥可以走，吕迪格还是应该留",
           "url": "https://soccer.hupu.com/",
           "hot": ""
-        },
-        {
-          "title": "[流言板]罗比-基恩：相比皇马，巴萨更适合哈兰德；亚马尔是超级巨星",
-          "url": "https://soccer.hupu.com/",
-          "hot": ""
         }
       ],
-      "count": 4,
+      "count": 8,
       "status": "success"
     },
     "懂球帝": {
